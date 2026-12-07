@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "recentPath": {
+      "type": "string",
+      "maxLength": 32768
+    }
+  },
+  "required": []
+}

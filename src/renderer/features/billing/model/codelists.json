@@ -1,0 +1,122 @@
+{
+  "type-of-data": {
+    "001": "Grundgebühr",
+    "002": "Verfahrensgebühr",
+    "003": "Terminsgebühr",
+    "004": "Einzeltätigkeit"
+  },
+  "type-of-stage__straf": {
+    "001": "Vorbereitendes Verfahren",
+    "002": "Erster Rechtszug",
+    "003": "Berufung",
+    "004": "Revision",
+    "005": "Wiederaufnahmeverfahren",
+    "006": "Strafvollstreckung"
+  },
+  "type-of-stage__owi": {
+    "001": "Verfahren vor der Verwaltungsbehörde",
+    "002": "Gerichtliches Verfahren im ersten Rechtszug",
+    "003": "Rechtsbeschwerde",
+    "004": "Wiederaufnahmeverfahren",
+    "005": "Vollstreckung",
+    "006": "Gnadensache"
+  },
+  "forum__straf": {
+    "001": "Amtsgericht",
+    "002": "Strafkammer / Jugendkammer, soweit nicht besondere 4118-Gruppe",
+    "003": "Oberlandesgericht im ersten Rechtszug",
+    "004": "Schwurgericht",
+    "005": "Strafkammer nach § 74a GVG (Staatsschutzkammer)",
+    "006": "Strafkammer nach § 74c GVG (Wirtschaftsstrafkammer)",
+    "007": "Jugendkammer in einer Sache, die nach allgemeinen Vorschriften zur Zuständigkeit des Schwurgerichts gehört"
+  },
+  "type-of-appointment__straf": {
+    "001": "Hauptverhandlung",
+    "002": "Richterliche Vernehmung",
+    "003": "Augenscheinseinnahme",
+    "004": "Vernehmung durch Staatsanwaltschaft oder andere Strafverfolgungsbehörde",
+    "005": "Termin über Untersuchungshaft oder einstweilige Unterbringung außerhalb der Hauptverhandlung",
+    "006": "Verhandlung im Rahmen des Täter-Opfer-Ausgleichs",
+    "007": "Sühnetermin nach § 380 StPO"
+  },
+  "type-of-appointment__owi": {
+    "001": "Hauptverhandlung",
+    "002": "Gerichtlicher Termin außerhalb der Hauptverhandlung",
+    "003": "Vernehmung vor der Polizei",
+    "004": "Vernehmung vor der Verwaltungsbehörde"
+  },
+  "einzeltaetigkeit__straf": {
+    "101": "Anfertigung oder Unterzeichnung einer Privatklage",
+    "102": "Berufungsrechtfertigung oder Erwiderung",
+    "103": "Führung des Verkehrs mit dem Verteidiger",
+    "104": "Beistandsleistung bei Vernehmung, Hauptverhandlung, Anhörung oder Augenschein",
+    "105": "Beistandsleistung im Klageerzwingungsverfahren",
+    "106": "Sonstige Tätigkeit in der Strafvollstreckung",
+    "201": "Einlegung eines Rechtsmittels",
+    "202": "Sonstiger Antrag, Gesuch oder Erklärung",
+    "203": "Sonstige Beistandsleistung",
+    "301": "Vertretung in einer Gnadensache",
+    "401": "Tätigkeit als beigeordnete Kontaktperson nach § 34a EGGVG",
+    "501": "Einzeltätigkeit ausschließlich zu einem vermögensrechtlichen Anspruch",
+    "001": "Anfertigung oder Unterzeichnung einer Revisionsbegründung",
+    "002": "Erklärung auf eine vom Staatsanwalt, Privatkläger oder Nebenkläger eingelegte Revision",
+    "003": "Schrift in Verfahren nach §§ 57a, 67e StGB"
+  },
+  "einzeltaetigkeit__owi": {
+    "001": "Einlegung eines Rechtsmittels oder Rechtsbehelfs",
+    "002": "Antrag, Gesuch oder Erklärung",
+    "003": "Beistandsleistung",
+    "004": "Vertretung in der Vollstreckung",
+    "005": "Vertretung in einer Gnadensache",
+    "006": "Sonstige Einzeltätigkeit"
+  },
+  "wiederaufnahme-art__straf": {
+    "001": "Vorbereitung eines Wiederaufnahmeantrags",
+    "002": "Verfahren über die Zulässigkeit des Antrags",
+    "003": "Weiteres Verfahren",
+    "004": "Beschwerdeverfahren nach § 372 StPO"
+  },
+  "strafvollstreckung-art__straf": {
+    "900": "Sonstiges Verfahren in der Strafvollstreckung",
+    "001": "Erledigung/Aussetzung der Unterbringung in der Sicherungsverwahrung",
+    "002": "Erledigung/Aussetzung der Unterbringung in einem psychiatrischen Krankenhaus",
+    "003": "Erledigung/Aussetzung der Unterbringung in einer Entziehungsanstalt",
+    "004": "Aussetzung des Restes einer zeitigen oder lebenslangen Freiheitsstrafe",
+    "005": "Widerruf einer Strafaussetzung oder der Aussetzung einer Maßregel zur Bewährung"
+  },
+  "adhaesion-art__straf": {
+    "001": "Erstinstanzliches Verfahren über vermögensrechtliche Ansprüche",
+    "002": "Berufungs- oder Revisionsverfahren über vermögensrechtliche Ansprüche",
+    "003": "Beschwerde gegen Absehen von einer Entscheidung nach § 406 Abs. 5 Satz 2 StPO"
+  },
+  "erledigungsgrund__straf": {
+    "001": "Nicht nur vorläufige Einstellung",
+    "002": "Nichteröffnung des Hauptverfahrens",
+    "003": "Rücknahme von Strafbefehls-Einspruch, Berufung oder Revision",
+    "004": "Beendigung durch Beschluss nach § 411 Abs. 1 Satz 3 StPO"
+  },
+  "erledigungsgrund__owi": {
+    "001": "Nicht nur vorläufige Einstellung",
+    "002": "Rücknahme des Einspruchs gegen den Bußgeldbescheid",
+    "003": "Rücknahme des Bußgeldbescheids nach Einspruch; gegen neuen Bescheid kein Einspruch",
+    "004": "Erledigung durch Rücknahme des Einspruchs oder der Rechtsbeschwerde",
+    "005": "Entscheidung durch Beschluss nach § 72 Abs. 1 Satz 1 OWiG"
+  },
+  "geldbusse-grundlage__owi": {
+    "001": "Zuletzt festgesetzte Geldbuße",
+    "002": "Maßgeblicher Regelsatz",
+    "003": "Mittlerer Betrag des angedrohten Geldbußenrahmens"
+  },
+  "adhaesion-anspruch-je-stufe": {
+    "001": "001",
+    "002": "001",
+    "003": "002",
+    "004": "002"
+  },
+  "4141-je-stufe": {
+    "001": ["001"],
+    "002": ["001", "002", "003", "004"],
+    "003": ["001", "003"],
+    "004": ["001", "003"]
+  }
+}

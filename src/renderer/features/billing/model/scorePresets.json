@@ -1,0 +1,182 @@
+{
+  "score-umfang": [
+    {
+      "label": "sehr geringer Umfang",
+      "score": 0
+    },
+    {
+      "label": "geringer Umfang",
+      "score": 30
+    },
+    {
+      "label": "etwas unterdurchschnittlicher Umfang",
+      "score": 40
+    },
+    {
+      "label": "durchschnittlicher Umfang",
+      "score": 50
+    },
+    {
+      "label": "etwas überdurchschnittlicher Umfang",
+      "score": 62.5
+    },
+    {
+      "label": "großer Umfang",
+      "score": 80
+    },
+    {
+      "label": "sehr großer Umfang",
+      "score": 100
+    }
+  ],
+  "score-schwierigkeit": [
+    {
+      "label": "stark verminderte Schwierigkeit",
+      "score": 0
+    },
+    {
+      "label": "verminderte Schwierigkeit",
+      "score": 30
+    },
+    {
+      "label": "leicht verminderte Schwierigkeit",
+      "score": 40
+    },
+    {
+      "label": "durchschnittliche Schwierigkeit",
+      "score": 50
+    },
+    {
+      "label": "leicht erhöhte Schwierigkeit",
+      "score": 62.5
+    },
+    {
+      "label": "erhöhte Schwierigkeit",
+      "score": 80
+    },
+    {
+      "label": "stark erhöhte Schwierigkeit",
+      "score": 100
+    }
+  ],
+  "score-bedeutung": [
+    {
+      "label": "stark verminderte Bedeutung",
+      "score": 0
+    },
+    {
+      "label": "verminderte Bedeutung",
+      "score": 30
+    },
+    {
+      "label": "leicht verminderte Bedeutung",
+      "score": 40
+    },
+    {
+      "label": "durchschnittliche Bedeutung",
+      "score": 50
+    },
+    {
+      "label": "leicht erhöhte Bedeutung",
+      "score": 62.5
+    },
+    {
+      "label": "erhöhte Bedeutung",
+      "score": 80
+    },
+    {
+      "label": "stark erhöhte Bedeutung",
+      "score": 100
+    }
+  ],
+  "score-einkommen": [
+    {
+      "label": "stark verminderte Einkommens- und Vermögensverhältnisse",
+      "score": 0
+    },
+    {
+      "label": "verminderte Einkommens- und Vermögensverhältnisse",
+      "score": 30
+    },
+    {
+      "label": "leicht verminderte Einkommens- und Vermögensverhältnisse",
+      "score": 40
+    },
+    {
+      "label": "durchschnittliche Einkommens- und Vermögensverhältnisse",
+      "score": 50
+    },
+    {
+      "label": "leicht erhöhte Einkommens- und Vermögensverhältnisse",
+      "score": 62.5
+    },
+    {
+      "label": "erhöhte Einkommens- und Vermögensverhältnisse",
+      "score": 80
+    },
+    {
+      "label": "stark erhöhte Einkommens- und Vermögensverhältnisse",
+      "score": 100
+    }
+  ],
+  "score-haftungsrisiko": [
+    {
+      "label": "stark vermindertes Haftungsrisiko",
+      "score": 0
+    },
+    {
+      "label": "vermindertes Haftungsrisiko",
+      "score": 30
+    },
+    {
+      "label": "leicht vermindertes Haftungsrisiko",
+      "score": 40
+    },
+    {
+      "label": "durchschnittliches Haftungsrisiko",
+      "score": 50
+    },
+    {
+      "label": "leicht erhöhtes Haftungsrisiko",
+      "score": 62.5
+    },
+    {
+      "label": "erhöhtes Haftungsrisiko",
+      "score": 80
+    },
+    {
+      "label": "stark erhöhtes Haftungsrisiko",
+      "score": 100
+    }
+  ],
+  "score-total": [
+    {
+      "label": "erheblich unterdurchschnittlich",
+      "score": 0
+    },
+    {
+      "label": "unterdurchschnittlich",
+      "score": 30
+    },
+    {
+      "label": "etwas unterdurchschnittlich",
+      "score": 40
+    },
+    {
+      "label": "durchschnittlich",
+      "score": 50
+    },
+    {
+      "label": "etwas überdurchschnittlich",
+      "score": 62.5
+    },
+    {
+      "label": "überdurchschnittlich",
+      "score": 80
+    },
+    {
+      "label": "erheblich überdurchschnittlich",
+      "score": 100
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "product": "proto__v0-0-4",
+  "icons": [
+    "home",
+    "menu",
+    "settings",
+    "help",
+    "create",
+    "close",
+    "save",
+    "edit",
+    "document-delete",
+    "document",
+    "document-list",
+    "document-report",
+    "search",
+    "filter",
+    "export-file",
+    "import-file",
+    "confirm",
+    "back",
+    "forward",
+    "list",
+    "link",
+    "calendar",
+    "alert",
+    "download",
+    "case-workspace"
+  ]
+}

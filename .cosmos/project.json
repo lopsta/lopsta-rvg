@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "cosmosVersion": "4.0.0",
+  "project": "proto__v0-0-4",
+  "profile": "application",
+  "manifests": {
+    "technical": "1.0.0",
+    "renderer": "2.0.0",
+    "iconography": "1.0.0",
+    "quality": "1.0.0",
+    "data": "1.0.0",
+    "security": "1.0.0",
+    "package": null,
+    "release": "1.0.0"
+  },
+  "capabilities": {
+    "renderer": true,
+    "electron": true,
+    "persistence": true,
+    "release": false
+  },
+  "ci": {
+    "required": true
+  },
+  "commands": {
+    "format": "format:check",
+    "lint": "lint",
+    "test": "test",
+    "build": "build",
+    "security": "test:security",
+    "e2e": "test:e2e",
+    "package": "make",
+    "packageSmoke": "test:package-smoke",
+    "migration": "test:migration"
+  }
+}

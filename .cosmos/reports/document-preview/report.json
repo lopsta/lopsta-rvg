@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "rightFilterColumn": true,
+  "previewExpands": true,
+  "summarySeparate": true,
+  "retainsChoice": true,
+  "minimumWidth": 768,
+  "fixedA4TableWidth": 745.6875,
+  "errors": []
+}

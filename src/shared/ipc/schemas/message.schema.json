@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["META", "OPTIONS", "PAYLOAD"],
+  "properties": {
+    "META": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["VERSION", "TYPE", "STATUS", "REQUEST_ID", "ENDPOINT", "SENDER"],
+      "properties": {
+        "VERSION": {
+          "const": "v1"
+        },
+        "TYPE": {
+          "enum": ["QUERY", "COMMAND"]
+        },
+        "STATUS": {
+          "const": "PENDING"
+        },
+        "REQUEST_ID": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "ENDPOINT": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ROUTE"],
+          "properties": {
+            "ROUTE": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            }
+          }
+        },
+        "SENDER": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": ["KIND"],
+          "properties": {
+            "KIND": {
+              "const": "renderer"
+            }
+          }
+        }
+      }
+    },
+    "OPTIONS": {
+      "type": "object"
+    },
+    "PAYLOAD": {}
+  }
+}

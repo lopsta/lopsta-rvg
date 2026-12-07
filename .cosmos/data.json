@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "persistence": ["json", "files"],
+  "encoding": "utf-8",
+  "timePolicy": "iso-8601",
+  "timezonePolicy": "Local minute date-times follow the RVG contract; recent-file timestamps use UTC ISO-8601.",
+  "idPolicy": "Workspace UUID and package META.id remain stable across saves.",
+  "nullPolicy": "Missing optional values are omitted; empty selections and empty arrays are explicit. No synthesized RVG input.",
+  "hasMigrations": false,
+  "backupRequired": false
+}

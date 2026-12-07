@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "canceled": {
+      "type": "boolean"
+    },
+    "error": {
+      "type": "string"
+    },
+    "warning": {
+      "type": "string"
+    },
+    "workspace": {
+      "type": "object"
+    },
+    "path": {
+      "type": "string"
+    },
+    "settings": {
+      "type": "object"
+    },
+    "recents": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "fonts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fontError": {
+      "type": ["string", "null"]
+    },
+    "settingsPath": {
+      "type": "string"
+    }
+  }
+}
